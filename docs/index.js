@@ -598,11 +598,11 @@ function shouldLose(timestamp) {
   drawPipes();
   ground.fillScreen();
   bird.draw();
+  if (DRAW_HITBOXES) bird.drawHitbox();
   pointsDisplay.drawPoints(points);
 
   if (!over) {
     bird.move(deltaTime);
-    if (DRAW_HITBOXES) bird.drawHitbox();
     if (bird.transform2d.y === canvas.height - 50) {
       // animateGameOverScale(2);
       over = true;
