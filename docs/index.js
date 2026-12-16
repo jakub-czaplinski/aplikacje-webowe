@@ -52,7 +52,7 @@ document.addEventListener("mousedown", function (e) {
 });
 
 //---------- global variables ---------- //
-let DRAW_HITBOXES = false;
+let DRAW_HITBOXES = true;
 let startTime, previousTime, elapsedTime;
 let bird;
 let pipes = [];
