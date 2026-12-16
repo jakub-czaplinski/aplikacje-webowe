@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import AddStudent from "./Dodawanie";
 
-interface StudentManagerProps {}
-
 interface Student {
   id: number;
   name: String;
@@ -10,7 +8,7 @@ interface Student {
   year: number;
 }
 
-export default function StudentManager(props: StudentManagerProps) {
+export default function StudentManager() {
   const [state, setState] = useState({
     students: [
       { id: 0, name: "Andrzej", surname: "Nowak", year: 2006 },

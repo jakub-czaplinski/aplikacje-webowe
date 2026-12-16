@@ -1,5 +1,3 @@
-import React from "react";
-import logo from "./logo.svg";
 import "./App.css";
 import Cart from "./components/koszyk/Koszyk";
 import NewCart from "./components/koszyk/NowyKoszyk";

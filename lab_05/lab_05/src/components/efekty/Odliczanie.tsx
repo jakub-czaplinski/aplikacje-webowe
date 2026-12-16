@@ -30,7 +30,7 @@ export default function Countdown() {
       setIntervalId(undefined);
       setButtonDisabled(true);
     }
-  }, [count]);
+  }, [count, intervalId]);
 
   return (
     <div className="bordered">

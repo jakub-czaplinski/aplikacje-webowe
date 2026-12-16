@@ -1,7 +1,5 @@
 import React from "react";
 
-interface StudentsProps {}
-
 interface Student {
   id: number;
   name: String;
